@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Langage SQL | Cours BD</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cours BD</a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="history.html">Histoire</a></li>
+                    <li class="dropdown" tabindex="0">
+                        <a href="javascript:void(0)">Chapitres</a>
+                        <ul class="dropdown-content">
+                            <li><a href="merise.html">MERISE</a></li>
+                            <li><a href="mcd.html">MCD</a></li>
+                            <li><a href="mld.html">MLD</a></li>
+                            <li><a href="sql.html" class="active">SQL</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="dashboard.html">Tableau de Bord</a></li>
+                    <li><a href="regulations.html">Réglementations</a></li>
+                    <li><a href="exemple.html">Projet Pratique</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="container">
+                <h1>Structured Query Language (SQL)</h1>
+                <p>Le langage standard pour interagir avec les bases de données relationnelles. <br>Définition,
+                    Manipulation et Interrogation des données.</p>
+            </div>
+        </div>
+
+        <div class="container section-overlap">
+            <!-- SQL Visual -->
+            <section class="mb-section">
+                <div class="card sql-main-card">
+                    <img src="images/sql_code_flow.png" alt="Visualisation Code SQL" class="img-fluid sql-img">
+                    <div style="padding: 2rem;">
+                        <p class="text-lg">SQL est un langage <strong>déclaratif</strong> : l'utilisateur spécifie les
+                            données souhaitées (WHAT) sans décrire la méthode d'accès (HOW).</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Command Cluster -->
+            <section class="mb-section">
+                <h2>Catégories de Commandes</h2>
+                <div class="card-grid mt-10">
+                    <div class="card" style="border-top: 4px solid var(--accent-cyan);">
+                        <h3>DDL (Data Definition Language)</h3>
+                        <p class="text-sm text-dim">Définition de la structure.</p>
+                        <ul style="margin-top: 1rem; list-style: none;">
+                            <li style="margin-bottom: 0.5rem;"><code style="color: var(--accent-cyan);">CREATE</code> :
+                                Créer une table/index.</li>
+                            <li style="margin-bottom: 0.5rem;"><code style="color: var(--accent-cyan);">ALTER</code> :
+                                Modifier une structure.</li>
+                            <li><code style="color: var(--accent-cyan);">DROP</code> : Supprimer un objet.</li>
+                        </ul>
+                    </div>
+                    <div class="card" style="border-top: 4px solid var(--primary-purple);">
+                        <h3>DML (Data Manipulation Language)</h3>
+                        <p class="text-sm text-dim">Gestion des données.</p>
+                        <ul style="margin-top: 1rem; list-style: none;">
+                            <li style="margin-bottom: 0.5rem;"><code style="color: var(--primary-purple);">INSERT</code>
+                                : Ajouter des lignes.</li>
+                            <li style="margin-bottom: 0.5rem;"><code style="color: var(--primary-purple);">UPDATE</code>
+                                : Mettre à jour des données.</li>
+                            <li><code style="color: var(--primary-purple);">DELETE</code> : Supprimer des lignes.</li>
+                        </ul>
+                    </div>
+                    <div class="card" style="border-top: 4px solid var(--accent-pink);">
+                        <h3>DQL (Data Query Language)</h3>
+                        <p class="text-sm text-dim">Interrogation.</p>
+                        <ul style="margin-top: 1rem; list-style: none;">
+                            <li><code style="color: var(--accent-pink);">SELECT</code> : Extraire des données (Filtrage,
+                                Tri, Jointures).</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Code Example -->
+            <section class="mb-section" data-reveal>
+                <div class="code-window hover-glow">
+                    <div class="code-header">
+                        <div class="window-dots">
+                            <div class="dot dot-red"></div>
+                            <div class="dot dot-yellow"></div>
+                            <div class="dot dot-green"></div>
+                        </div>
+                        <div class="file-name">exemple_requete.sql</div>
+                    </div>
+                    <div class="code-content" style="padding: 2rem; text-align: left;">
+                        <pre><code class="language-sql" style="color: #e2e8f0; text-align: left;">
+<span class="keyword">SELECT</span> nom, prenom, email
+<span class="keyword">FROM</span> Etudiants
+<span class="keyword">WHERE</span> filiere = <span class="string">'Informatique'</span>
+<span class="keyword">AND</span> moyenne > <span class="number">12</span>;
+
+<span class="comment">-- Sélectionne les étudiants en informatique 
+-- ayant plus de 12 de moyenne.</span>
+                        </code></pre>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Video Section: Featured Lecture -->
+            <section class="mb-section" data-reveal>
+                <div class="featured-video-card hover-glow">
+                    <div class="featured-header">
+                        <span class="play-icon">▶</span>
+                        <div class="featured-content-info">
+                            <span class="featured-label">Tutoriel Académique :</span>
+                            <h3 class="featured-title">Les Bases du SQL</h3>
+                        </div>
+                    </div>
+
+                    <div class="video-wrapper">
+                        <iframe src="https://drive.google.com/file/d/1garbgwQgyODepXUyMggUct_sEFSN0tt9/preview"
+                            allow="autoplay" allowfullscreen loading="lazy"></iframe>
+                    </div>
+
+                    <hr class="card-divider">
+
+                    <p class="featured-description">
+                        Maîtrisez les requêtes fondamentales (SELECT, INSERT, UPDATE) avec ce guide pratique et
+                        interactif.
+                    </p>
+
+                    <div class="card-footer">
+                        <span class="badge-status">Module 4 - Langage SQL</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Transition -->
+            <div class="mt-block transition-area">
+                <p><em>Application : Analyse de Données.</em></p>
+                <div class="btn-container">
+                    <a href="dashboard.html" class="btn btn-secondary">Chapitre Suivant : Tableau de Bord &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Cours BD</h4>
+                <p>Support de cours académique pour l'apprentissage de la conception et de la gestion des bases de
+                    données.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Plan du Site</h4>
+                <a href="index.html">Accueil</a>
+                <a href="merise.html">Chapitres</a>
+                <a href="dashboard.html">Tableau de Bord</a>
+                <a href="regulations.html">Réglementations</a>
+            </div>
+            <div class="footer-column">
+                <h4>Informations</h4>
+                <p>Étudiante : Elbagh Wissal</p>
+                <p>Établissement : FST-Settat</p>
+                <p>Année : 2025-2026</p>
+                <p>Email : <a href="mailto:wissalelbagh01@gmail.com"
+                        style="display:inline; margin:0; color:var(--text-dim);">wissalelbagh01@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cours Bases de Données. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

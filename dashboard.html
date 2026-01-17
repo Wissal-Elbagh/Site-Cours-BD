@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de Bord | Cours BD</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cours BD</a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="history.html">Histoire</a></li>
+                    <li class="dropdown" tabindex="0">
+                        <a href="javascript:void(0)">Chapitres</a>
+                        <ul class="dropdown-content">
+                            <li><a href="merise.html">MERISE</a></li>
+                            <li><a href="mcd.html">MCD</a></li>
+                            <li><a href="mld.html">MLD</a></li>
+                            <li><a href="sql.html">SQL</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="dashboard.html" class="active">Tableau de Bord</a></li>
+                    <li><a href="regulations.html">Réglementations</a></li>
+                    <li><a href="exemple.html">Projet Pratique</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="container">
+                <h1>Visualisation de Données & BI</h1>
+                <p>Transformer les données brutes en informations décisionnelles. <br>Introduction aux Tableaux de Bord
+                    et Indicateurs Clés de Performance (KPI).</p>
+            </div>
+        </div>
+
+        <div class="container section-overlap">
+            <!-- Dashboard Hologram Visual -->
+            <section class="mb-section" data-reveal>
+                <div class="card context-card dashboard-main-card hover-glow">
+                    <img src="images/dashboard_hologram.png" alt="Concept de Tableau de Bord Futuriste"
+                        class="img-fluid dashboard-img">
+                    <div style="padding: 2rem;">
+                        <div class="flex-layout">
+                            <div class="flex-item" style="flex: 1.2;">
+                                <h2 class="mb-small"
+                                    style="position: relative; display: inline-block; line-height: 1.3;">
+                                    Importance de la BI <br>
+                                    <span style="font-size: 0.7em; opacity: 0.8; font-weight: 400;">(Business
+                                        Intelligence)</span>
+                                    <span
+                                        style="display: block; width: 60px; height: 4px; background: var(--gradient-brand); margin-top: 10px; border-radius: 2px;"></span>
+                                </h2>
+                                <p class="text-lg" style="margin-top: 2rem; color: var(--text-main);">Les décideurs ont
+                                    besoin de synthèses, pas de tables brutes. La BI permet de suivre
+                                    l'évolution de l'activité via des graphiques et des KPI.</p>
+                            </div>
+                            <div class="flex-item">
+                                <div class="code-window hover-glow"
+                                    style="text-align: left; background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.1);">
+                                    <div class="code-header">
+                                        <div class="window-dots">
+                                            <div class="dot dot-red"></div>
+                                            <div class="dot dot-yellow"></div>
+                                            <div class="dot dot-green"></div>
+                                        </div>
+                                        <div class="file-name" style="font-size: 0.75rem; opacity: 0.6;">analytics.sql
+                                        </div>
+                                    </div>
+                                    <div class="code-content"
+                                        style="padding: 1.5rem; font-family: 'Space Grotesk', monospace;">
+                                        <pre><code style="color: #e2e8f0; font-size: 0.9rem; line-height: 1.6;">
+<span style="color: #c084fc;">SELECT</span> mois, <span style="color: #60a5fa;">SUM</span>(chiffre_affaire) 
+<span style="color: #c084fc;">FROM</span> ventes 
+<span style="color: #c084fc;">GROUP BY</span> mois;
+                                        </code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-section mt-block" data-reveal>
+                <h2>Exemple d'Indicateurs (KPI)</h2>
+                <div class="card-grid kpi-grid">
+                    <div class="card kpi-card hover-glow">
+                        <div class="kpi-value text-accent-cyan">98.5%</div>
+                        <p class="text-sm text-uppercase">Taux de Disponibilité</p>
+                    </div>
+                    <div class="card kpi-card hover-glow">
+                        <div class="kpi-value text-accent-pink">1 402</div>
+                        <p class="text-sm text-uppercase">Intrusions Bloquées</p>
+                    </div>
+                    <div class="card kpi-card hover-glow">
+                        <div class="kpi-value text-primary-purple">0.04s</div>
+                        <p class="text-sm text-uppercase">Temps de Réponse</p>
+                    </div>
+                    <div class="card kpi-card hover-glow">
+                        <div class="kpi-value text-white">340 To</div>
+                        <p class="text-sm text-uppercase">Volume Données</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Transition -->
+            <div class="mt-block" style="text-align: right;">
+                <p><em>Aspects Légaux et Sécurité. <a href="regulations.html" class="btn btn-secondary"
+                            style="margin-left: 1rem;">Chapitre Suivant : Réglementations &rarr;</a></em></p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Cours BD</h4>
+                <p>Support de cours académique pour l'apprentissage de la conception et de la gestion des bases de
+                    données.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Plan du Site</h4>
+                <a href="index.html">Accueil</a>
+                <a href="merise.html">Chapitres</a>
+                <a href="dashboard.html">Tableau de Bord</a>
+                <a href="regulations.html">Réglementations</a>
+            </div>
+            <div class="footer-column">
+                <h4>Informations</h4>
+                <p>Étudiante : Elbagh Wissal</p>
+                <p>Établissement : FST-Settat</p>
+                <p>Année : 2025-2026</p>
+                <p>Email : <a href="mailto:wissalelbagh01@gmail.com"
+                        style="display:inline; margin:0; color:var(--text-dim);">wissalelbagh01@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cours Bases de Données. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

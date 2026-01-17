@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le MCD | Cours BD</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cours BD</a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="history.html">Histoire</a></li>
+                    <li class="dropdown" tabindex="0">
+                        <a href="javascript:void(0)">Chapitres</a>
+                        <ul class="dropdown-content">
+                            <li><a href="merise.html">MERISE</a></li>
+                            <li><a href="mcd.html" class="active">MCD</a></li>
+                            <li><a href="mld.html">MLD</a></li>
+                            <li><a href="sql.html">SQL</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="dashboard.html">Tableau de Bord</a></li>
+                    <li><a href="regulations.html">Réglementations</a></li>
+                    <li><a href="exemple.html">Projet Pratique</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="container">
+                <h1>Modèle Conceptuel de Données (MCD)</h1>
+                <p>Représentation graphique statique du système d'information. <br>Le but est de décrire les objets du
+                    système et leurs relations.</p>
+            </div>
+        </div>
+
+        <div class="container section-overlap">
+            <!-- Nexus Visualization -->
+            <section class="mb-section" data-reveal>
+                <div class="flex-layout align-center reverse-wrap">
+                    <div class="flex-item">
+                        <img src="images/mcd_entity_rel.png" alt="Diagramme Entité-Association Artistique"
+                            class="img-fluid mcd-illus-img">
+                    </div>
+                    <div class="flex-item">
+                        <h2>Concepts Fondamentaux</h2>
+                        <div class="mb-content">
+                            <h4 class="text-accent-cyan">1. Entité (Individu)</h4>
+                            <p class="text-muted">Représentation d'un objet matériel ou immatériel. Ex: <em>Client</em>,
+                                <em>Produit</em>.
+                            </p>
+                        </div>
+                        <div class="mb-content">
+                            <h4 class="text-accent-pink">2. Association (Relation)</h4>
+                            <p class="text-muted">Lien sémantique entre plusieurs entités. Ex: <em>Acheter</em>,
+                                <em>Appartenir</em>.
+                            </p>
+                        </div>
+                        <div class="mb-content">
+                            <h4 class="text-white">3. Cardinalité</h4>
+                            <p class="text-muted">Nombres minimum et maximum d'occurrences de l'association pour une
+                                occurrence de l'entité.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Cardinality Matrix -->
+            <section class="mb-section">
+                <div class="card bg-blue-light">
+                    <h3>Tableau des Cardinalités</h3>
+                    <p class="mb-content text-sm">Référence pour définir les contraintes.</p>
+                    <div class="table-wrapper">
+                        <table class="table-schema">
+                            <thead>
+                                <tr>
+                                    <th>Cardinalité</th>
+                                    <th>Signification</th>
+                                    <th>Exemple</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong style="color: var(--accent-cyan);">0,1</strong></td>
+                                    <td>Au plus une fois. (Optionnel)</td>
+                                    <td>Un employé possède 0 ou 1 bureau attribué.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong style="color: var(--secondary-purple);">1,1</strong></td>
+                                    <td>Exactement une fois. (Obligatoire)</td>
+                                    <td>Une facture est émise par exactement 1 client.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong style="color: var(--accent-pink);">0,n</strong></td>
+                                    <td>Plusieurs fois (ou aucune).</td>
+                                    <td>Un client passe 0 ou n commandes.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong style="color: var(--white);">1,n</strong></td>
+                                    <td>Au moins une fois.</td>
+                                    <td>Une commande contient au moins 1 article.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Video Section: Featured Lecture -->
+            <section class="mb-section" data-reveal>
+                <div class="featured-video-card hover-glow">
+                    <div class="featured-header">
+                        <span class="play-icon">▶</span>
+                        <div class="featured-content-info">
+                            <span class="featured-label">Tutoriel Académique :</span>
+                            <h3 class="featured-title">Construction du MCD</h3>
+                        </div>
+                    </div>
+
+                    <div class="video-wrapper">
+                        <iframe src="https://drive.google.com/file/d/1CuL2EUlDnAAsqwFFk_xDUQ6OQgNaej5i/preview"
+                            allow="autoplay" allowfullscreen loading="lazy"></iframe>
+                    </div>
+
+                    <hr class="card-divider">
+
+                    <p class="featured-description">
+                        Apprenez à modéliser les entités et leurs relations pour construire une base de données robuste.
+                    </p>
+
+                    <div class="card-footer">
+                        <span class="badge-status">Module 2 - Modélisation</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Transition -->
+            <div class="mt-block" style="text-align: right;">
+                <p><em>Prochaine étape : Passage au Modèle Logique. <a href="mld.html" class="btn btn-secondary"
+                            style="margin-left: 1rem;">Chapitre Suivant : MLD &rarr;</a></em></p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Cours BD</h4>
+                <p>Support de cours académique pour l'apprentissage de la conception et de la gestion des bases de
+                    données.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Plan du Site</h4>
+                <a href="index.html">Accueil</a>
+                <a href="merise.html">Chapitres</a>
+                <a href="dashboard.html">Tableau de Bord</a>
+                <a href="regulations.html">Réglementations</a>
+            </div>
+            <div class="footer-column">
+                <h4>Informations</h4>
+                <p>Étudiante : Elbagh Wissal</p>
+                <p>Établissement : FST-Settat</p>
+                <p>Année : 2025-2026</p>
+                <p>Email : <a href="mailto:wissalelbagh01@gmail.com"
+                        style="display:inline; margin:0; color:var(--text-dim);">wissalelbagh01@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cours Bases de Données. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

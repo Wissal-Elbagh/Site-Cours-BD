@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réglementations & Sécurité | Cours BD</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cours BD</a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="history.html">Histoire</a></li>
+                    <li class="dropdown" tabindex="0">
+                        <a href="javascript:void(0)">Chapitres</a>
+                        <ul class="dropdown-content">
+                            <li><a href="merise.html">MERISE</a></li>
+                            <li><a href="mcd.html">MCD</a></li>
+                            <li><a href="mld.html">MLD</a></li>
+                            <li><a href="sql.html">SQL</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="dashboard.html">Tableau de Bord</a></li>
+                    <li><a href="regulations.html" class="active">Réglementations</a></li>
+                    <li><a href="exemple.html">Projet Pratique</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="container">
+                <h1>Sécurité et Réglementations</h1>
+                <p>Garantir l'intégrité, la confidentialité et la disponibilité des données. <br>Propriétés ACID et
+                    conformité RGPD.</p>
+            </div>
+        </div>
+
+        <div class="container section-overlap">
+
+            <!-- Security Visual -->
+            <section class="mb-section" data-reveal>
+                <div class="flex-layout align-center">
+                    <div class="flex-item">
+                        <img src="images/security_lock.png" alt="Concept Sécurité des Données"
+                            class="img-fluid security-img">
+                    </div>
+                    <div class="flex-item">
+                        <h2>Les Propriétés ACID</h2>
+                        <p>Les transactions dans un SGBD doivent respecter 4 principes fondamentaux pour assurer la
+                            fiabilité.</p>
+                        <ul style="list-style: none;">
+                            <li class="mb-small"><strong style="color: var(--accent-cyan);">Atomicité</strong> : La
+                                transaction s'exécute entièrement ou pas du tout.</li>
+                            <li class="mb-small"><strong style="color: var(--primary-purple);">Cohérence</strong> : La
+                                base passe d'un état valide à un autre état valide.</li>
+                            <li class="mb-small"><strong style="color: var(--accent-pink);">Isolation</strong> : Les
+                                transactions simultanées n'interfèrent pas entre elles.</li>
+                            <li class="mb-small"><strong style="color: var(--white);">Durabilité</strong> : Une fois
+                                validée, la donnée est sauvegardée de manière permanente.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CIA Triad -->
+            <section class="mb-section mt-block" data-reveal>
+                <h2>La Triade de Sécurité (CIA)</h2>
+                <div class="card-grid mt-10">
+                    <div class="card hover-glow" style="border-top: 4px solid var(--accent-cyan);">
+                        <h3>Confidentialité</h3>
+                        <p class="text-sm">Assurer que les données ne sont accessibles qu'aux personnes autorisées
+                            (Chiffrement, Droits d'accès).</p>
+                    </div>
+                    <div class="card hover-glow" style="border-top: 4px solid var(--accent-pink);">
+                        <h3>Intégrité</h3>
+                        <p class="text-sm">Garantir que les données n'ont pas été altérées ou corrompues (Hashing,
+                            Signatures).</p>
+                    </div>
+                    <div class="card hover-glow" style="border-top: 4px solid var(--primary-purple);">
+                        <h3>Disponibilité</h3>
+                        <p class="text-sm">Assurer que le système reste accessible aux utilisateurs (Redondance,
+                            Sauvegardes).</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Final Course Completion -->
+            <div class="card mt-block completion-card">
+                <h2 style="margin-bottom: 2rem;">Fin de la Partie Théorique</h2>
+                <p class="text-lg">Vous maîtrisez désormais les concepts fondamentaux. Il est temps de passer à la
+                    pratique.</p>
+                <div class="mt-content">
+                    <a href="exemple.html" class="btn btn-primary">Lancer le Cas Pratique (Projet)</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Cours BD</h4>
+                <p>Support de cours académique pour l'apprentissage de la conception et de la gestion des bases de
+                    données.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Plan du Site</h4>
+                <a href="index.html">Accueil</a>
+                <a href="merise.html">Chapitres</a>
+                <a href="dashboard.html">Tableau de Bord</a>
+                <a href="regulations.html">Réglementations</a>
+            </div>
+            <div class="footer-column">
+                <h4>Informations</h4>
+                <p>Étudiante : Elbagh Wissal</p>
+                <p>Établissement : FST-Settat</p>
+                <p>Année : 2025-2026</p>
+                <p>Email : <a href="mailto:wissalelbagh01@gmail.com"
+                        style="display:inline; margin:0; color:var(--text-dim);">wissalelbagh01@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cours Bases de Données. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

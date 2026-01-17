@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet Pratique | Cours BD</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cours BD</a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="history.html">Histoire</a></li>
+                    <li class="dropdown" tabindex="0">
+                        <a href="javascript:void(0)">Chapitres</a>
+                        <ul class="dropdown-content">
+                            <li><a href="merise.html">MERISE</a></li>
+                            <li><a href="mcd.html">MCD</a></li>
+                            <li><a href="mld.html">MLD</a></li>
+                            <li><a href="sql.html">SQL</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="dashboard.html">Tableau de Bord</a></li>
+                    <li><a href="regulations.html">Réglementations</a></li>
+                    <li><a href="exemple.html" class="active">Projet Pratique</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="container">
+                <h1>Étude de Cas : Gestion de Bibliothèque</h1>
+                <p>Application concrète des concepts étudiés. <br>De l'analyse des besoins au déploiement de la base de
+                    données.</p>
+            </div>
+        </div>
+
+        <div class="container section-overlap">
+
+            <!-- Project Timeline -->
+            <section class="mb-section" data-reveal>
+                <div class="card timeline-card hover-glow">
+                    <div class="timeline-badges">
+                        <div class="badge badge-step-1">1. ANALYSE</div>
+                        <div class="badge badge-arrow">➜</div>
+                        <div class="badge badge-step-2">2. CONCEPTION</div>
+                        <div class="badge badge-arrow">➜</div>
+                        <div class="badge badge-step-3">3. LOGIQUE</div>
+                        <div class="badge badge-arrow">➜</div>
+                        <div class="badge badge-step-4">4. IMPLÉMENTATION</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Phase 1: Analysis -->
+            <section class="mb-section">
+                <h2 style="color: var(--accent-cyan);">Phase 1 : Analyse des Besoins</h2>
+                <div class="flex-layout">
+                    <div class="flex-item">
+                        <div class="card bg-blue-light">
+                            <h4 class="text-sm text-uppercase text-muted mb-small">Interview Client (Responsable
+                                Bibliothèque)</h4>
+                            <p style="font-style: italic; color: var(--white);">"Nous avons 3000 membres et des milliers
+                                de livres. La gestion actuelle sur papier entraîne des erreurs et des pertes. Nous avons
+                                besoin d'un système pour suivre les emprunts et identifier les retards supérieurs à 15
+                                jours."</p>
+                        </div>
+                    </div>
+                    <div class="flex-item">
+                        <h4 class="text-sm text-uppercase text-muted mb-small">Dictionnaire des Données</h4>
+                        <ul style="list-style: none;">
+                            <li class="mb-small">🎯 <strong>Acteurs :</strong> Membres (Adhérents).</li>
+                            <li class="mb-small">📦 <strong>Objets :</strong> Livres (Titre, ISBN).</li>
+                            <li class="mb-small">⚡ <strong>Processus :</strong> Emprunter (Date début, Date fin).</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Phase 2 & 3: MCD/MLD -->
+            <section class="mb-section">
+                <div class="flex-layout reverse-wrap">
+                    <div class="flex-item">
+                        <h2 style="color: var(--primary-purple);">Phase 2 & 3 : Modélisation</h2>
+                        <p>Formalisation des règles de gestion identifiées lors de l'analyse.</p>
+                        <div class="card" style="border-left: 4px solid var(--primary-purple);">
+                            <strong>Règle de Gestion :</strong> Un membre peut emprunter plusieurs livres. Un exemplaire
+                            de livre ne peut être emprunté que par un seul membre à la fois.
+                        </div>
+                    </div>
+                    <div class="flex-item">
+                        <div class="code-window hover-glow" style="text-align: left; padding: 0; overflow: hidden;">
+                            <div class="code-header">
+                                <div class="window-dots">
+                                    <div class="dot dot-red"></div>
+                                    <div class="dot dot-yellow"></div>
+                                    <div class="dot dot-green"></div>
+                                </div>
+                                <div class="file-name">schema_logique.mld</div>
+                            </div>
+                            <div class="code-content" style="padding: 1.5rem; overflow-x: auto;">
+                                <pre><code style="font-family: 'Space Grotesk', monospace; line-height: 1.5; color: var(--text-main); font-size: 0.95rem;">
+<span style="color: var(--text-dim);">// MODÈLE LOGIQUE RELATIONNEL</span>
+
+<span style="color: var(--white); font-weight: 700;">MEMBRE</span> ( <span style="color: var(--accent-cyan); text-decoration: underline;">id_membre</span>, nom, email )
+
+<span style="color: var(--white); font-weight: 700;">LIVRE</span> ( <span style="color: var(--accent-cyan); text-decoration: underline;">id_livre</span>, titre, isbn )
+
+<span style="color: var(--white); font-weight: 700;">EMPRUNT</span> ( <span style="color: var(--primary-purple); text-decoration: underline; text-decoration-style: dotted;">#id_membre</span>, <span style="color: var(--primary-purple); text-decoration: underline; text-decoration-style: dotted;">#id_livre</span>, date_emprunt )
+                                </code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Phase 4: SQL Code -->
+            <section class="mb-section">
+                <h2 style="color: var(--white);">Phase 4 : Script SQL de Création</h2>
+                <div class="code-window hover-glow" style="padding: 0; overflow: hidden;">
+                    <div class="code-header">
+                        <div class="window-dots">
+                            <div class="dot dot-red"></div>
+                            <div class="dot dot-yellow"></div>
+                            <div class="dot dot-green"></div>
+                        </div>
+                        <div class="file-name">creation_tables.sql</div>
+                    </div>
+                    <div class="code-content" style="padding: 2rem; text-align: left;">
+                        <pre><code class="language-sql" style="color: #e2e8f0; text-align: left;">
+<span style="color: #c084fc;">CREATE TABLE</span> EMPRUNT (
+    id_membre <span style="color: #60a5fa;">INT</span>,
+    id_livre <span style="color: #60a5fa;">INT</span>,
+    date_emprunt <span style="color: #60a5fa;">DATE</span>,
+    <span style="color: #c084fc;">PRIMARY KEY</span> (id_membre, id_livre),
+    <span style="color: #c084fc;">FOREIGN KEY</span> (id_membre) <span style="color: #c084fc;">REFERENCES</span> MEMBRE(id),
+    <span style="color: #c084fc;">FOREIGN KEY</span> (id_livre) <span style="color: #c084fc;">REFERENCES</span> LIVRE(id)
+);
+                        </code></pre>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Final Status -->
+            <div class="card mt-block success-card" data-reveal>
+                <h2 class="text-success">PROJET VALIDÉ</h2>
+                <p>Le système répond aux exigences fonctionnelles du client. La base de données est prête pour la
+                    production.</p>
+                <div class="mt-content">
+                    <a href="index.html" class="btn btn-primary">Retour à l'Accueil</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Cours BD</h4>
+                <p>Support de cours académique pour l'apprentissage de la conception et de la gestion des bases de
+                    données.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Plan du Site</h4>
+                <a href="index.html">Accueil</a>
+                <a href="merise.html">Chapitres</a>
+                <a href="dashboard.html">Tableau de Bord</a>
+                <a href="regulations.html">Réglementations</a>
+            </div>
+            <div class="footer-column">
+                <h4>Informations</h4>
+                <p>Étudiante : Elbagh Wissal</p>
+                <p>Établissement : FST-Settat</p>
+                <p>Année : 2025-2026</p>
+                <p>Email : <a href="mailto:wissalelbagh01@gmail.com"
+                        style="display:inline; margin:0; color:var(--text-dim);">wissalelbagh01@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cours Bases de Données. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

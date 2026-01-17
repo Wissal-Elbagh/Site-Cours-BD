@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cours Bases de Données | Accueil</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Preloading for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cours BD</a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Accueil</a></li>
+                    <li><a href="history.html">Histoire</a></li>
+                    <li class="dropdown" tabindex="0">
+                        <a href="javascript:void(0)">Chapitres</a>
+                        <ul class="dropdown-content">
+                            <li><a href="merise.html">MERISE</a></li>
+                            <li><a href="mcd.html">MCD</a></li>
+                            <li><a href="mld.html">MLD</a></li>
+                            <li><a href="sql.html">SQL</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="dashboard.html">Tableau de Bord</a></li>
+                    <li><a href="regulations.html">Réglementations</a></li>
+                    <li><a href="exemple.html">Projet Pratique</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="container">
+                <h1>Cours de Bases de Données</h1>
+                <p>Une ressource pédagogique complète pour les étudiants en informatique. <br>De la modélisation
+                    conceptuelle à l'implémentation SQL et à l'administration.</p>
+                <div class="btn-container">
+                    <a href="history.html" class="btn btn-primary">Commencer le Module 1</a>
+                    <a href="exemple.html" class="btn btn-secondary">Voir le Projet Final</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container section-overlap">
+            <div class="card-grid">
+                <!-- Card 1 -->
+                <div class="card hover-glow" data-reveal>
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">📜</div>
+                    <h3>1. Histoire & Évolution</h3>
+                    <p>Comprendre le passage des systèmes de fichiers vers les SGBD relationnels modernes.</p>
+                    <a href="history.html" class="btn btn-secondary">Voir le Chapitre</a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card hover-glow" data-reveal>
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">📐</div>
+                    <h3>2. Modélisation</h3>
+                    <p>Apprenez MERISE, le MCD et le MLD pour structurer vos données sans erreurs.</p>
+                    <a href="merise.html" class="btn btn-secondary">Voir la Méthode</a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card hover-glow" data-reveal>
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🔧</div>
+                    <h3>3. SQL Pratique</h3>
+                    <p>De la création de tables aux requêtes complexes. Le standard universel.</p>
+                    <a href="sql.html" class="btn btn-secondary">Maîtriser SQL</a>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card hover-glow" data-reveal>
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">📊</div>
+                    <h3>4. Business Intelligence</h3>
+                    <p>Introduction aux Tableaux de Bord et à la visualisation des données (KPI).</p>
+                    <a href="dashboard.html" class="btn btn-secondary">Voir le Chapitre</a>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="card hover-glow" data-reveal>
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🛡️</div>
+                    <h3>5. Sécurité & Normes</h3>
+                    <p>Les propriétés ACID, la gestion des transactions et la conformité RGPD.</p>
+                    <a href="regulations.html" class="btn btn-secondary">Voir le Chapitre</a>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="card hover-glow" data-reveal>
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🎓</div>
+                    <h3>6. Cas Pratique</h3>
+                    <p>Application complète : Conception d'une base de données de bibliothèque (MCD à SQL).</p>
+                    <a href="exemple.html" class="btn btn-secondary">Voir le Projet</a>
+                </div>
+            </div>
+
+            <!-- Academic Context Section -->
+            <section class="mb-section mt-block" data-reveal>
+                <div class="academic-callout flex-layout">
+                    <div class="flex-item">
+                        <h2 class="mb-content">Pourquoi ce cours ?</h2>
+                        <p class="text-lg">Les bases de données sont le cœur de toute application informatique moderne.
+                        </p>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 1rem; color: var(--accent-cyan);"><strong
+                                    style="color: white;">Fondamental :</strong> Indispensable pour tout développeur
+                                Backend/Fullstack.</li>
+                            <li style="margin-bottom: 1rem; color: var(--primary-purple);"><strong
+                                    style="color: white;">Professionnalisant :</strong> Compétences directement
+                                applicables
+                                en entreprise.</li>
+                            <li style="margin-bottom: 1rem; color: var(--accent-pink);"><strong
+                                    style="color: white;">Structuré :</strong> Une approche pas-à-pas, de la théorie à
+                                la
+                                pratique.</li>
+                        </ul>
+                    </div>
+                    <div class="flex-item branding-callout">
+                        <div class="brand-abbreviation">SITD</div>
+                        <div class="brand-full">Systèmes d'Information et Traitement de Données</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Cours BD</h4>
+                <p>Support de cours académique pour l'apprentissage de la conception et de la gestion des bases de
+                    données.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Plan du Site</h4>
+                <a href="index.html">Accueil</a>
+                <a href="merise.html">Chapitres</a>
+                <a href="dashboard.html">Tableau de Bord</a>
+                <a href="regulations.html">Réglementations</a>
+            </div>
+            <div class="footer-column">
+                <h4>Informations</h4>
+                <p>Étudiante : Elbagh Wissal</p>
+                <p>Établissement : FST-Settat</p>
+                <p>Année : 2025-2026</p>
+                <p>Email : <a href="mailto:wissalelbagh01@gmail.com"
+                        style="display:inline; margin:0; color:var(--text-dim);">wissalelbagh01@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cours Bases de Données. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

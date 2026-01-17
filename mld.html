@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le MLD | Cours BD</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cours BD</a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="history.html">Histoire</a></li>
+                    <li class="dropdown" tabindex="0">
+                        <a href="javascript:void(0)">Chapitres</a>
+                        <ul class="dropdown-content">
+                            <li><a href="merise.html">MERISE</a></li>
+                            <li><a href="mcd.html">MCD</a></li>
+                            <li><a href="mld.html" class="active">MLD</a></li>
+                            <li><a href="sql.html">SQL</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="dashboard.html">Tableau de Bord</a></li>
+                    <li><a href="regulations.html">Réglementations</a></li>
+                    <li><a href="exemple.html">Projet Pratique</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="container">
+                <h1>Modèle Logique de Données (MLD)</h1>
+                <p>Transformation du MCD en schémas relationnels. <br>Préparation de la structure pour l'implémentation
+                    physique.</p>
+            </div>
+        </div>
+
+        <div class="container section-overlap">
+
+            <!-- Transformation Rules -->
+            <section class="mb-section" data-reveal>
+                <div class="flex-layout align-center">
+                    <div class="flex-item">
+                        <h2>Règles de Passage MCD vers MLD</h2>
+                        <p>Le passage au niveau logique obéit à trois règles principales pour convertir les entités et
+                            associations en tables.</p>
+                        <div class="card bg-blue-light mb-content">
+                            <h4 class="text-primary-blue">Règle #1 : Entité = Table</h4>
+                            <p class="text-sm">Chaque entité du MCD devient une table. Son identifiant devient la
+                                <strong style="text-decoration: underline;">Clé Primaire (PK)</strong>.
+                            </p>
+                        </div>
+                        <div class="card bg-blue-light mb-content">
+                            <h4 class="text-primary-purple">Règle #2 : Association (x,n) = Clé Étrangère</h4>
+                            <p class="text-sm">Dans une relation un-à-plusieurs, la clé primaire de l'entité côté "un"
+                                migre comme <strong
+                                    style="text-decoration: underline; text-decoration-style: dotted;">Clé Étrangère
+                                    (FK)</strong> vers la table côté "plusieurs".</p>
+                        </div>
+                        <div class="card bg-blue-light">
+                            <h4 class="text-accent-pink">Règle #3 : Association (n,n) = Table de Jointure</h4>
+                            <p class="text-sm">Dans une relation plusieurs-à-plusieurs, une nouvelle table est créée.
+                                Elle contient comme clés étrangères les clés primaires des deux tables liées.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Video Section: Featured Lecture -->
+            <section class="mb-section" data-reveal>
+                <div class="featured-video-card hover-glow">
+                    <div class="featured-header">
+                        <span class="play-icon">▶</span>
+                        <div class="featured-content-info">
+                            <span class="featured-label">Tutoriel Académique :</span>
+                            <h3 class="featured-title">Règles de Transformation MLD</h3>
+                        </div>
+                    </div>
+
+                    <div class="video-wrapper">
+                        <iframe src="https://drive.google.com/file/d/1szLxmbsnZ54KDwJl5WOc3lrwqgFwxRnR/preview"
+                            allow="autoplay" allowfullscreen loading="lazy"></iframe>
+                    </div>
+
+                    <hr class="card-divider">
+
+                    <p class="featured-description">
+                        Découvrez comment transformer vos modèles conceptuels en tables relationnelles optimisées.
+                    </p>
+
+                    <div class="card-footer">
+                        <span class="badge-status">Module 3 - Logique</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Normalization -->
+            <section class="mb-section mt-block">
+                <h2>Normalisation</h2>
+                <p class="mb-small">Processus visant à éliminer la redondance et assurer l'intégrité des données via les
+                    Formes Normales (FN).</p>
+                <div class="card-grid mt-10">
+                    <div class="card">
+                        <h3>1ère Forme Normale (1FN)</h3>
+                        <p class="text-muted">Atomicité des attributs. Chaque champ contient une valeur unique et
+                            indivisible.</p>
+                    </div>
+                    <div class="card">
+                        <h3>2ème Forme Normale (2FN)</h3>
+                        <p class="text-muted">Tout attribut non-clé dépend de la totalité de la clé primaire (et pas
+                            d'une partie de celle-ci).</p>
+                    </div>
+                    <div class="card">
+                        <h3>3ème Forme Normale (3FN)</h3>
+                        <p class="text-muted">Tout attribut non-clé dépend directement de la clé primaire (pas de
+                            dépendance transitive).</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Transition -->
+            <div class="mt-block" style="text-align: right;">
+                <p><em>Prochaine étape : Implémentation. <a href="sql.html" class="btn btn-secondary"
+                            style="margin-left: 1rem;">Chapitre Suivant : SQL &rarr;</a></em></p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Cours BD</h4>
+                <p>Support de cours académique pour l'apprentissage de la conception et de la gestion des bases de
+                    données.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Plan du Site</h4>
+                <a href="index.html">Accueil</a>
+                <a href="merise.html">Chapitres</a>
+                <a href="dashboard.html">Tableau de Bord</a>
+                <a href="regulations.html">Réglementations</a>
+            </div>
+            <div class="footer-column">
+                <h4>Informations</h4>
+                <p>Étudiante : Elbagh Wissal</p>
+                <p>Établissement : FST-Settat</p>
+                <p>Année : 2025-2026</p>
+                <p>Email : <a href="mailto:wissalelbagh01@gmail.com"
+                        style="display:inline; margin:0; color:var(--text-dim);">wissalelbagh01@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cours Bases de Données. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

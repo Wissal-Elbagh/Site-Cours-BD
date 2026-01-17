@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Méthode MERISE | Cours BD</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cours BD</a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="history.html">Histoire</a></li>
+                    <li class="dropdown" tabindex="0">
+                        <a href="javascript:void(0)">Chapitres</a>
+                        <ul class="dropdown-content">
+                            <li><a href="merise.html" class="active">MERISE</a></li>
+                            <li><a href="mcd.html">MCD</a></li>
+                            <li><a href="mld.html">MLD</a></li>
+                            <li><a href="sql.html">SQL</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="dashboard.html">Tableau de Bord</a></li>
+                    <li><a href="regulations.html">Réglementations</a></li>
+                    <li><a href="exemple.html">Projet Pratique</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="container">
+                <h1>Méthodologie MERISE</h1>
+                <p>Méthode d'Étude et de Réalisation Informatique pour les Systèmes d'Entreprise. <br>Le standard pour
+                    la conception de systèmes d'information.</p>
+            </div>
+        </div>
+
+        <div class="container section-overlap">
+
+            <!-- Cycle of Abstraction Visual -->
+            <section class="mb-section" data-reveal>
+                <div class="card abstraction-container">
+                    <h2 class="mb-content">Le Cycle d'Abstraction</h2>
+                    <p class="text-lg abstraction-p">MERISE préconise une approche par
+                        niveaux successifs de modélisation.</p>
+
+                    <!-- GENERATED IMAGE EMBED -->
+                    <img src="images/merise_cycle.png" alt="Cycle d'Abstraction MERISE"
+                        class="img-fluid abstraction-img">
+
+                    <div class="card-grid mt-10 abstraction-grid">
+                        <div class="card bg-blue-light">
+                            <h4 class="text-accent-cyan">1. Niveau Conceptuel (MCD)</h4>
+                            <p class="text-sm">Description statique des données sans contraintes techniques. On parle
+                                d'<strong>Entités</strong> et d'<strong>Associations</strong>.</p>
+                        </div>
+                        <div class="card bg-blue-light">
+                            <h4 class="text-primary-purple">2. Niveau Logique (MLD)</h4>
+                            <p class="text-sm">Adaptation du modèle conceptuel aux contraintes des SGBD relationnels. On
+                                parle de <strong>Tables</strong> et de <strong>Clés Étrangères</strong>.</p>
+                        </div>
+                        <div class="card bg-blue-light">
+                            <h4 class="text-accent-pink">3. Niveau Physique (MPD)</h4>
+                            <p class="text-sm">Implémentation technique spécifique au SGBD choisi (Oracle, MySQL). On
+                                parle de <strong>Fichiers</strong>, <strong>Index</strong> et <strong>Stockage</strong>.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Video Section: Featured Lecture -->
+            <section class="mb-section" data-reveal>
+                <div class="featured-video-card hover-glow">
+                    <div class="featured-header">
+                        <span class="play-icon">▶</span>
+                        <div class="featured-content-info">
+                            <span class="featured-label">Featured Lecture:</span>
+                            <h3 class="featured-title">Introduction to MERISE</h3>
+                        </div>
+                    </div>
+
+                    <div class="video-wrapper">
+                        <iframe src="https://drive.google.com/file/d/1kYt4k9vh9j2ZOpSsMlDw1mLjiN_2bMeh/preview"
+                            allow="autoplay" allowfullscreen loading="lazy"></iframe>
+                    </div>
+
+                    <hr class="card-divider">
+
+                    <p class="featured-description">
+                        A comprehensive visual introduction covering origins and core concepts.
+                    </p>
+
+                    <div class="card-footer">
+                        <span class="badge-status">Introduction Course</span>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <!-- Transition -->
+            <div class="mt-block" style="text-align: right;">
+                <p><em>Étape suivante : Le Modèle Conceptuel de Données. <a href="mcd.html" class="btn btn-secondary"
+                            style="margin-left: 1rem;">Chapitre Suivant : MCD &rarr;</a></em></p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Cours BD</h4>
+                <p>Support de cours académique pour l'apprentissage de la conception et de la gestion des bases de
+                    données.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Plan du Site</h4>
+                <a href="index.html">Accueil</a>
+                <a href="merise.html">Chapitres</a>
+                <a href="dashboard.html">Tableau de Bord</a>
+                <a href="regulations.html">Réglementations</a>
+            </div>
+            <div class="footer-column">
+                <h4>Informations</h4>
+                <p>Étudiante : Elbagh Wissal</p>
+                <p>Établissement : FST-Settat</p>
+                <p>Année : 2025-2026</p>
+                <p>Email : <a href="mailto:wissalelbagh01@gmail.com"
+                        style="display:inline; margin:0; color:var(--text-dim);">wissalelbagh01@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cours Bases de Données. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
